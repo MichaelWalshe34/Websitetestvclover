@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Michael Dock-Walshe built a Python timesheet application that checks daily hours, saves employee records and calculates weekly totals for a team.">
+  <meta name="theme-color" content="#1d5fd1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Employee timesheet reporting | Michael Dock-Walshe</title>
+  <link rel="canonical" href="https://michaelwalshe34.com/projects/timesheet-application/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:site_name" content="Michael Dock-Walshe">
+  <meta property="og:title" content="Employee timesheet reporting | Michael Dock-Walshe">
+  <meta property="og:description" content="Michael Dock-Walshe built a Python timesheet application that checks daily hours, saves employee records and calculates weekly totals for a team.">
+  <meta property="og:url" content="https://michaelwalshe34.com/projects/timesheet-application/">
+  <meta property="og:image" content="https://michaelwalshe34.com/assets/images/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Michael Dock-Walshe, IT support and Python automation, Greater Brisbane">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/images/favicon.png" type="image/png" sizes="48x48">
+  <script src="../../assets/js/theme.js"></script>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../../index.html" aria-label="Michael Dock-Walshe, home">
+        <img src="../../assets/images/mdw.png" width="565" height="360" alt="">
+      </a>
+      <nav aria-label="Primary">
+        <div class="navigation">
+          <a href="../index.html">Projects</a>
+          <a href="../../index.html#experience">Experience</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../index.html#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <button class="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path class="moon-icon" d="M20.2 14.2A8.6 8.6 0 0 1 9.8 3.8a8.6 8.6 0 1 0 10.4 10.4Z"/>
+      <g class="sun-icon">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+      </g>
+    </svg>
+  </button>
+  <main id="main-content" tabindex="-1">
+    <div class="wrap page-header">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Home</a></li><li><a href="../index.html">Projects</a></li><li aria-current="page">Timesheet reporting</li></ol></nav>
+      <p class="eyebrow">Python desktop application</p>
+      <h1>Employee timesheet reporting</h1>
+      <p class="page-lead">I built a desktop application that lets employees enter their hours for the week and gives a reviewer a single report with individual and team totals.</p>
+    </div>
+    <div class="wrap study-layout">
+      <div class="study-body">
+        <figure class="project-media">
+          <img src="../../assets/images/timesheet-flow.svg" width="640" height="360" alt="Five weekday entries of 6, 7, 8, 5 and 4 hours add up to 30 hours.">
+          <figcaption>In this example, one employee’s five entries contribute 30 hours to the team total.</figcaption>
+        </figure>
+        <section class="study-section" aria-labelledby="timesheet-entry">
+          <h2 id="timesheet-entry">Checking hours before saving</h2>
+          <p>I designed the Tkinter form around a Monday-to-Friday working week. It accepts whole hours from 0 to 24 for each day and rejects values outside that range before saving the employee’s record.</p>
+        </section>
+        <section class="study-section" aria-labelledby="timesheet-report">
+          <h2 id="timesheet-report">Calculating the weekly report</h2>
+          <p>Each employee has a local CSV file. The report reads the five weekday values, calculates the employee’s total, then adds the individual totals to produce the team figure.</p>
+        </section>
+        <section class="study-section" aria-labelledby="timesheet-review">
+          <h2 id="timesheet-review">What the code review showed</h2>
+          <p>A new submission replaces the employee’s previous record, and the report reads a fixed list of files. The next change I would make is to save each entry against a specific week so earlier reports can be reproduced.</p>
+          <p>I would also add a clear prompt for blank or non-numeric entries. In the current version, those entries can fail when the form converts them to whole numbers.</p>
+        </section>
+        <section class="study-section" aria-labelledby="timesheet-source">
+          <h2 id="timesheet-source">Source code</h2>
+          <p><a href="https://github.com/MichaelWalshe34/Work-From-Home">View the timesheet application on GitHub</a></p>
+        </section>
+      </div>
+      <aside class="study-facts" aria-labelledby="project-details">
+        <h2 id="project-details">Project details</h2>
+        <dl>
+          <dt class="eyebrow">Built with</dt>
+          <dd>Python and Tkinter</dd>
+          <dt class="eyebrow">Storage</dt>
+          <dd>One local CSV file per employee</dd>
+          <dt class="eyebrow">Project scope</dt>
+          <dd>Desktop prototype reviewed against its public source code</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">Michael Dock-Walshe</p>
+      <div class="actions">
+        <a class="action-link" href="../index.html">All projects</a>
+        <a class="action-link" href="https://github.com/MichaelWalshe34">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

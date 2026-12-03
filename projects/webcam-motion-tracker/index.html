@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Michael Dock-Walshe developed an OpenCV webcam tracker that filters small changes and reports motion once per active grid cell in each frame.">
+  <meta name="theme-color" content="#1d5fd1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Webcam motion tracker | Michael Dock-Walshe</title>
+  <link rel="canonical" href="https://michaelwalshe34.com/projects/webcam-motion-tracker/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:site_name" content="Michael Dock-Walshe">
+  <meta property="og:title" content="Webcam motion tracker | Michael Dock-Walshe">
+  <meta property="og:description" content="Michael Dock-Walshe developed an OpenCV webcam tracker that filters small changes and reports motion once per active grid cell in each frame.">
+  <meta property="og:url" content="https://michaelwalshe34.com/projects/webcam-motion-tracker/">
+  <meta property="og:image" content="https://michaelwalshe34.com/assets/images/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Michael Dock-Walshe, IT support and Python automation, Greater Brisbane">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/images/favicon.png" type="image/png" sizes="48x48">
+  <script src="../../assets/js/theme.js"></script>
+  <link rel="stylesheet" href="../../assets/css/tokens.css">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../../index.html" aria-label="Michael Dock-Walshe, home">
+        <img src="../../assets/images/mdw.png" width="565" height="360" alt="">
+      </a>
+      <nav aria-label="Primary">
+        <div class="navigation">
+          <a href="../index.html">Projects</a>
+          <a href="../../index.html#experience">Experience</a>
+          <a href="../../index.html#about">About</a>
+          <a href="../../index.html#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <button class="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path class="moon-icon" d="M20.2 14.2A8.6 8.6 0 0 1 9.8 3.8a8.6 8.6 0 1 0 10.4 10.4Z"/>
+      <g class="sun-icon">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+      </g>
+    </svg>
+  </button>
+  <main id="main-content" tabindex="-1">
+    <div class="wrap page-header">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../../index.html">Home</a></li><li><a href="../index.html">Projects</a></li><li aria-current="page">Motion tracker</li></ol></nav>
+      <p class="eyebrow">Computer vision</p>
+      <h1>Webcam motion tracker</h1>
+      <p class="page-lead">I built a Python tool that shows where movement occurs in a webcam feed. It divides the image into 48 cells and reports each active cell once per frame.</p>
+    </div>
+    <div class="wrap study-layout">
+      <div class="study-body">
+        <figure class="project-media">
+          <img src="../../assets/images/motion-grid.svg" width="640" height="360" alt="Three detections occupy two cells on a grid with six rows and eight columns.">
+          <figcaption>Three detections produce two location reports because two detections share a cell.</figcaption>
+        </figure>
+        <section class="study-section" aria-labelledby="tracker-filter">
+          <h2 id="tracker-filter">Filtering small changes</h2>
+          <p>A webcam picks up small changes even when the scene looks still. I used OpenCV to compare each frame with a background model, then filtered out small regions before highlighting the remaining movement.</p>
+        </section>
+        <section class="study-section" aria-labelledby="tracker-grid">
+          <h2 id="tracker-grid">Reporting a location</h2>
+          <p>I mapped each remaining detection to a cell on a 6 × 8 grid. If a moving object produced several fragments in one cell, the program grouped them into one report for that frame. That made the output easier to interpret.</p>
+        </section>
+        <section class="study-section" aria-labelledby="tracker-tradeoffs">
+          <h2 id="tracker-tradeoffs">Working with grid boundaries</h2>
+          <p>Two separate movements in the same cell produce a single location report. To assess that trade-off, I would record the same movement in the centre of a cell and across its edge, then repeat the comparison under different lighting.</p>
+        </section>
+      </div>
+      <aside class="study-facts" aria-labelledby="project-details">
+        <h2 id="project-details">Project details</h2>
+        <dl>
+          <dt class="eyebrow">Built with</dt>
+          <dd>Python and OpenCV</dd>
+          <dt class="eyebrow">Input</dt>
+          <dd>Webcam frames</dd>
+          <dt class="eyebrow">Output</dt>
+          <dd>Active cells in a six-row, eight-column grid</dd>
+        </dl>
+      </aside>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">Michael Dock-Walshe</p>
+      <div class="actions">
+        <a class="action-link" href="../index.html">All projects</a>
+        <a class="action-link" href="https://github.com/MichaelWalshe34">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

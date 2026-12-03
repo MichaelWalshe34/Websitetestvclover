@@ -1,45 +1,218 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en-AU">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Work in Progress — Michael Dock-Walshe</title>
+  <meta name="description" content="Michael Dock-Walshe is a Brisbane robotics graduate seeking an entry-level IT support role. Explore his Windows troubleshooting experience and Python automation projects.">
+  <meta name="theme-color" content="#1d5fd1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Michael Dock-Walshe | IT Support &amp; Python Automation</title>
   <link rel="canonical" href="https://michaelwalshe34.com/">
-  <link rel="icon" href="images/mdw-holding-logo.jpg" type="image/jpeg">
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      min-height: 100svh;
-      display: grid;
-      place-items: center;
-      padding: 2rem;
-      background: #fff;
-      color: #141414;
-      font-family: system-ui, sans-serif;
-    }
-    main {
-      width: min(100%, 24rem);
-      display: grid;
-      justify-items: center;
-      gap: clamp(1.5rem, 4vw, 2.25rem);
-      text-align: center;
-    }
-    img { display: block; width: 100%; height: auto; }
-    h1 {
-      margin: 0;
-      font-size: clamp(1.25rem, 3vw, 1.625rem);
-      line-height: 1.25;
-      font-weight: 550;
-      letter-spacing: -0.025em;
-    }
-  </style>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:site_name" content="Michael Dock-Walshe">
+  <meta property="og:title" content="Michael Dock-Walshe | IT Support &amp; Python Automation">
+  <meta property="og:description" content="Michael Dock-Walshe is a Brisbane robotics graduate seeking an entry-level IT support role. Explore his Windows troubleshooting experience and Python automation projects.">
+  <meta property="og:url" content="https://michaelwalshe34.com/">
+  <meta property="og:image" content="https://michaelwalshe34.com/assets/images/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Michael Dock-Walshe, IT support and Python automation, Greater Brisbane">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="48x48">
+  <script src="assets/js/theme.js"></script>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <main>
-    <img src="images/mdw-holding-logo.jpg" width="848" height="516" alt="Michael Dock-Walshe logo">
-    <h1>Work in Progress</h1>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html" aria-label="Michael Dock-Walshe, home">
+        <img src="assets/images/mdw.png" width="565" height="360" alt="">
+      </a>
+      <nav aria-label="Primary">
+        <div class="navigation">
+          <a href="#work">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <button class="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path class="moon-icon" d="M20.2 14.2A8.6 8.6 0 0 1 9.8 3.8a8.6 8.6 0 1 0 10.4 10.4Z"/>
+      <g class="sun-icon">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+      </g>
+    </svg>
+  </button>
+  <main id="main-content" tabindex="-1">
+    <section class="hero wrap" aria-labelledby="owner-name">
+      <p class="eyebrow">North Lakes · Greater Brisbane, QLD</p>
+      <div class="hero-grid">
+        <div>
+          <h1 class="owner-name" id="owner-name">Michael Dock-Walshe</h1>
+          <p class="direction">IT support &amp; Python automation</p>
+        </div>
+        <p class="hero-copy">I’m a TAFE Queensland robotics graduate looking for my first IT support role. I help classmates and friends troubleshoot Windows PCs and printers, and I write Python tools to simplify everyday tasks.</p>
+      </div>
+      <div class="actions">
+        <a class="button" href="#work">Explore my projects</a>
+        <a class="action-link" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-heading">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="work-heading">Selected projects</h2>
+          <a class="action-link" href="projects/index.html">All projects</a>
+        </div>
+        <article class="project-row">
+          <div class="project-heading">
+            <p class="project-meta">Desktop application</p>
+            <h3>Employee timesheet reporting</h3>
+          </div>
+          <figure class="project-media">
+            <img src="assets/images/timesheet-flow.svg" width="640" height="360" alt="Five sample entries of 6, 7, 8, 5 and 4 hours pass through a CSV file to give a 30-hour week.">
+            <figcaption>Sample timesheet for one employee</figcaption>
+          </figure>
+          <div class="project-copy">
+            <p>I built a form that checks daily hours before saving them. A separate report adds up each employee’s week and gives the reviewer a team total.</p>
+            <p class="project-tags">Python · Tkinter · CSV</p>
+            <div class="actions">
+              <a class="action-link" href="projects/timesheet-application/index.html">Explore the timesheet application</a>
+              <a class="action-link" href="https://github.com/MichaelWalshe34/Work-From-Home">View source on GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-row">
+          <div class="project-heading">
+            <p class="project-meta">TAFE Queensland coursework</p>
+            <h3>Packing-line conveyor simulation</h3>
+          </div>
+          <figure class="project-media">
+            <img src="assets/images/conveyor-sequence.svg" width="640" height="360" alt="The parts conveyor fills a box with five items. The box conveyor then advances the box and the counter resets." loading="lazy">
+            <figcaption>One cycle of the simulated packing line</figcaption>
+          </figure>
+          <div class="project-copy">
+            <p>I translated a packing-line brief into six rungs of ladder logic. Two simulated conveyors work in sequence to fill each box with five parts and move it along.</p>
+            <p class="project-tags">PLC ladder logic · Sensors · Counters</p>
+            <div class="actions">
+              <a class="action-link" href="projects/conveyor-simulation/index.html">See the conveyor sequence</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-row">
+          <div class="project-heading">
+            <p class="project-meta">Computer vision prototype</p>
+            <h3>Webcam motion tracker</h3>
+          </div>
+          <figure class="project-media">
+            <img src="assets/images/motion-grid.svg" width="640" height="360" alt="Multiple detections fall in the same grid cell and produce one location report for that frame." loading="lazy">
+            <figcaption>Example of grouping motion detections by cell</figcaption>
+          </figure>
+          <div class="project-copy">
+            <p>I built a webcam tool that reports where movement occurs. It filters out small changes in the image and groups nearby detections so each active cell is reported once per frame.</p>
+            <p class="project-tags">Python · OpenCV</p>
+            <div class="actions">
+              <a class="action-link" href="projects/webcam-motion-tracker/index.html">Explore the motion tracker</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities" aria-labelledby="capabilities-heading">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="capabilities-heading">Technical skills</h2></div>
+        <dl class="capabilities">
+          <div class="capability">
+            <dt>Desktop support</dt>
+            <dd>I assemble PCs, configure Windows and set up printers. After a fix, I show the person what to check if the issue returns.</dd>
+          </div>
+          <div class="capability">
+            <dt>Python development</dt>
+            <dd>I build desktop forms in Tkinter, validate user input and use CSV files to store records and calculate totals.</dd>
+          </div>
+          <div class="capability">
+            <dt>Industrial automation</dt>
+            <dd>I map sensors and motors to controller inputs and outputs, then write ladder logic to coordinate their operation in simulation.</dd>
+          </div>
+          <div class="capability">
+            <dt>Computer vision</dt>
+            <dd>I use OpenCV to compare webcam frames with a background model, filter minor changes and locate movement on a grid.</dd>
+          </div>
+          <div class="capability">
+            <dt>Version control &amp; documentation</dt>
+            <dd>I use Git and GitHub to track code changes and document how my projects work, including test results and known limitations.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-heading">
+      <div class="wrap">
+        <div class="section-heading"><h2 id="experience-heading">Experience &amp; education</h2></div>
+        <div class="experience-grid">
+          <article>
+            <p class="eyebrow">TAFE Queensland, South Bank · June 2026</p>
+            <h3>Certificate II in Autonomous Robotics</h3>
+            <p>I completed practical training in Python, robotics and programmable logic controllers. For my packing-line assessment, I documented the control sequence and drew the connections between the controller, sensors and motors.</p>
+          </article>
+          <article>
+            <p class="eyebrow">KFC · August 2024 to present</p>
+            <h3>Kitchen Team Member</h3>
+            <p>During peak service, I coordinate food preparation and cleaning with the rest of the kitchen team. I operate commercial cooking equipment and follow food safety procedures throughout each shift.</p>
+          </article>
+          <article>
+            <p class="eyebrow">Completed 2026</p>
+            <h3>Certificate of Education</h3>
+          </article>
+          <article>
+            <p class="eyebrow">Completed 2026</p>
+            <h3>Certificate I in Construction</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="wrap">
+        <div class="prose">
+          <h2 id="about-heading">How I troubleshoot</h2>
+          <p>When a Python package failed to build on Python 3.13, I set up a separate 3.11 environment to investigate. The application still reported missing face-recognition models. I checked the installed packages and found the models were present. That narrowed the next question to why the application couldn’t find them.</p>
+          <p>I take the same approach when I use AI to help write code. On my <a href="projects/capri-obs/index.html">Capri OBS voice-control project</a>, I specified when the tool should ask for clarification and used a synthetic speech test to check the order of two requested actions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <div class="prose">
+          <h2 id="contact-heading">Get in touch</h2>
+          <p>I’m available for casual, part-time or contract work in Greater Brisbane. If you’re hiring for an entry-level IT support or automation role, I’d welcome the chance to discuss it.</p>
+          <div class="actions">
+            <a class="button" href="mailto:michaelwalshe34@gmail.com">michaelwalshe34@gmail.com</a>
+            <a class="action-link" href="https://github.com/MichaelWalshe34">GitHub profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">Michael Dock-Walshe</p>
+      <div class="actions">
+        <a class="action-link" href="projects/index.html">All projects</a>
+        <a class="action-link" href="https://github.com/MichaelWalshe34">GitHub</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

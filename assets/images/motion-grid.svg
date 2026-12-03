@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="title description">
+  <title id="title">Mapping motion to grid cells</title>
+  <desc id="description">Three points occupy two highlighted cells. Two points share the first cell, so the tracker reports two active locations in this frame.</desc>
+  <rect width="640" height="360" fill="#edf2f7"/>
+  <text x="36" y="47" fill="#4b5b6b" font-family="monospace" font-size="18" letter-spacing="1.4">LOCATING MOVEMENT IN A FRAME</text>
+  <path d="M36 65H604" stroke="#acbbca"/>
+
+  <rect x="36" y="94" width="320" height="192" fill="#fff"/>
+  <path d="M156 158H196V190H156ZM236 190H276V222H236Z" fill="#c7ddf2"/>
+  <path d="M76 94V286M116 94V286M156 94V286M196 94V286M236 94V286M276 94V286M316 94V286M36 126H356M36 158H356M36 190H356M36 222H356M36 254H356" fill="none" stroke="#acbbca"/>
+  <path d="M36 94H356V286H36Z" fill="none" stroke="#17212d" stroke-width="2"/>
+  <path d="M156 158H196V190H156ZM236 190H276V222H236Z" fill="none" stroke="#174f96" stroke-width="2"/>
+  <g fill="#174f96">
+    <circle cx="168" cy="169" r="4"/><circle cx="183" cy="178" r="4"/><circle cx="256" cy="205" r="4"/>
+  </g>
+  <text x="36" y="322" fill="#4b5b6b" font-family="Arial, sans-serif" font-size="22">6 rows × 8 columns</text>
+
+  <path d="M393 129V187M393 200V258" fill="none" stroke="#174f96" stroke-width="2"/>
+  <g fill="#fff" stroke="#174f96" stroke-width="2.5">
+    <circle cx="393" cy="121" r="7"/><circle cx="393" cy="192" r="7"/><circle cx="393" cy="263" r="7"/>
+  </g>
+  <g fill="#17212d" font-family="Arial, sans-serif" font-size="23" font-weight="600">
+    <text x="411" y="129">Find changes</text>
+    <text x="411" y="200">Filter noise</text>
+    <text x="411" y="271">Report by cell</text>
+  </g>
+</svg>

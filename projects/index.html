@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Michael Dock-Walshe explains how he built a Python timesheet tool, programmed a simulated packing line, tracked webcam movement and tested voice commands for OBS Studio.">
+  <meta name="theme-color" content="#1d5fd1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Technical projects | Michael Dock-Walshe</title>
+  <link rel="canonical" href="https://michaelwalshe34.com/projects/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_AU">
+  <meta property="og:site_name" content="Michael Dock-Walshe">
+  <meta property="og:title" content="Technical projects | Michael Dock-Walshe">
+  <meta property="og:description" content="Four technical case studies covering Python reporting, PLC ladder logic, computer vision and voice control for OBS Studio.">
+  <meta property="og:url" content="https://michaelwalshe34.com/projects/">
+  <meta property="og:image" content="https://michaelwalshe34.com/assets/images/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Michael Dock-Walshe, IT support and Python automation, Greater Brisbane">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/images/favicon.png" type="image/png" sizes="48x48">
+  <script src="../assets/js/theme.js"></script>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="../index.html" aria-label="Michael Dock-Walshe, home">
+        <img src="../assets/images/mdw.png" width="565" height="360" alt="">
+      </a>
+      <nav aria-label="Primary">
+        <div class="navigation">
+          <a href="index.html" aria-current="page">Projects</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#about">About</a>
+          <a href="../index.html#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <button class="theme-switch" type="button" role="switch" aria-label="Dark mode" aria-checked="false" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path class="moon-icon" d="M20.2 14.2A8.6 8.6 0 0 1 9.8 3.8a8.6 8.6 0 1 0 10.4 10.4Z"/>
+      <g class="sun-icon">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+      </g>
+    </svg>
+  </button>
+  <main id="main-content" tabindex="-1">
+    <div class="wrap page-header">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li aria-current="page">Projects</li></ol></nav>
+      <h1>Technical projects</h1>
+      <p class="page-lead">These four projects show how I approach a technical problem, decide what the software should do and check the result.</p>
+    </div>
+    <div class="wrap archive">
+      <article class="archive-row">
+        <h2><a href="timesheet-application/index.html">Employee timesheet reporting</a></h2>
+        <div>
+          <p>I built a desktop form that checks each day's hours before saving them. It calculates weekly totals for each employee and for the team.</p>
+          <p class="project-tags">Python &middot; Tkinter &middot; CSV</p>
+        </div>
+        <div class="archive-detail">
+          <p class="project-meta">Desktop application</p>
+          <a class="action-link" href="https://github.com/MichaelWalshe34/Work-From-Home">Timesheet code on GitHub</a>
+        </div>
+      </article>
+      <article class="archive-row">
+        <h2><a href="webcam-motion-tracker/index.html">Webcam motion tracker</a></h2>
+        <div>
+          <p>I divided a webcam view into a 6 &times; 8 grid to report where movement occurred. The tracker filters out small changes and reports each active cell once per frame.</p>
+          <p class="project-tags">Python &middot; OpenCV</p>
+        </div>
+        <div class="archive-detail">
+          <p class="project-meta">Computer vision prototype</p>
+        </div>
+      </article>
+      <article class="archive-row">
+        <h2><a href="conveyor-simulation/index.html">Packing-line conveyor simulation</a></h2>
+        <div>
+          <p>At TAFE Queensland, I wrote ladder logic for two simulated conveyors. The sequence counts five parts into each box, moves the filled box along and resets for the next one.</p>
+          <p class="project-tags">PLC ladder logic &middot; Sensors &middot; Counters</p>
+        </div>
+        <div class="archive-detail">
+          <p class="project-meta">TAFE simulation</p>
+        </div>
+      </article>
+      <article class="archive-row">
+        <h2><a href="capri-obs/index.html">Capri OBS voice control</a></h2>
+        <div>
+          <p>I defined how a voice command should handle two similarly named scenes in OBS Studio. I used synthetic speech to check the order of actions in a multi-step request.</p>
+          <p class="project-tags">Windows &middot; Local speech recognition &middot; OBS Studio</p>
+        </div>
+        <div class="archive-detail">
+          <p class="project-meta">AI-assisted development</p>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">Michael Dock-Walshe</p>
+      <div class="actions">
+        <a class="action-link" href="index.html">All projects</a>
+        <a class="action-link" href="https://github.com/MichaelWalshe34">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

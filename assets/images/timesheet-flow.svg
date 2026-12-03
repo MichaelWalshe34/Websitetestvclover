@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="title description">
+  <title id="title">An employee’s weekly hours</title>
+  <desc id="description">Five sample weekday entries of six, seven, eight, five and four hours are saved to an employee’s CSV file. The report sums them to 30 hours.</desc>
+  <rect width="640" height="360" fill="#edf2f7"/>
+  <text x="36" y="47" fill="#4b5b6b" font-family="monospace" font-size="18" letter-spacing="1.4">FROM DAILY HOURS TO A WEEKLY TOTAL</text>
+  <path d="M36 65H604M36 264H604" stroke="#acbbca"/>
+
+  <!-- Deliberately synthetic values with no identifying data. -->
+  <path d="M36 222H212" fill="none" stroke="#17212d" stroke-width="2"/>
+  <g fill="#c7ddf2" stroke="#174f96" stroke-width="1.5">
+    <path d="M42 162H66V222H42ZM77 152H101V222H77ZM112 142H136V222H112ZM147 172H171V222H147ZM182 182H206V222H182Z"/>
+  </g>
+  <g fill="#174f96" font-family="monospace" font-size="21" text-anchor="middle">
+    <text x="54" y="152">6</text><text x="89" y="142">7</text><text x="124" y="132">8</text><text x="159" y="162">5</text><text x="194" y="172">4</text>
+  </g>
+
+  <path d="M276 119H343L372 148V223H276Z" fill="#fff" stroke="#17212d" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M343 119V148H372" fill="#c7ddf2" stroke="#17212d" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="324" y="195" fill="#174f96" font-family="monospace" font-size="27" font-weight="700" text-anchor="middle">CSV</text>
+
+  <path d="M455 119H604V223H455Z" fill="#dce9f5" stroke="#174f96" stroke-width="2.5"/>
+  <text x="529.5" y="185" fill="#174f96" font-family="Arial, sans-serif" font-size="42" font-weight="600" text-anchor="middle">30 h</text>
+
+  <path d="M227 174H256M248 166L256 174L248 182M399 174H434M426 166L434 174L426 182" fill="none" stroke="#174f96" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="#17212d" font-family="Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+    <text x="124" y="299">Daily entries</text><text x="324" y="299">Employee CSV</text><text x="529.5" y="299">Week’s total</text>
+  </g>
+  <text x="124" y="326" fill="#4b5b6b" font-family="Arial, sans-serif" font-size="20" text-anchor="middle">0–24 hours a day</text>
+</svg>
