@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Michael Dock-Walshe explains how he built a Python timesheet tool, programmed a simulated packing line, tracked webcam movement and tested voice commands for OBS Studio.">
+  <meta name="description" content="Six projects by Michael Dock-Walshe covering Windows diagnostics, automated inspection, voice control, reporting, PLCs and computer vision.">
   <meta name="theme-color" content="#1d5fd1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Technical projects | Michael Dock-Walshe</title>
@@ -12,7 +12,7 @@
   <meta property="og:locale" content="en_AU">
   <meta property="og:site_name" content="Michael Dock-Walshe">
   <meta property="og:title" content="Technical projects | Michael Dock-Walshe">
-  <meta property="og:description" content="Four technical case studies covering Python reporting, PLC ladder logic, computer vision and voice control for OBS Studio.">
+  <meta property="og:description" content="Six projects by Michael Dock-Walshe covering Windows diagnostics, automated inspection, voice control, reporting, PLCs and computer vision.">
   <meta property="og:url" content="https://michaelwalshe34.com/projects/">
   <meta property="og:image" content="https://michaelwalshe34.com/assets/images/social.png">
   <meta property="og:image:width" content="1200">
@@ -55,9 +55,29 @@
     <div class="wrap page-header">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li aria-current="page">Projects</li></ol></nav>
       <h1>Technical projects</h1>
-      <p class="page-lead">These four projects show how I approach a technical problem, decide what the software should do and check the result.</p>
+      <p class="page-lead">These six projects show how I approach a technical problem, decide what the software should do and check the result.</p>
     </div>
     <div class="wrap archive">
+      <article class="archive-row">
+        <h2><a href="pc-health-desk/index.html">PC Health Desk</a></h2>
+        <div><p>I built a Windows app that runs 16 read-only checks. Compare two visits to see which issue cleared and which still needs investigation.</p><p class="project-tags">Python · PySide6 · Windows</p></div>
+        <div class="archive-detail"><p class="project-meta">Windows diagnostics</p></div>
+      </article>
+      <article class="archive-row">
+        <h2><a href="camera-inspection/index.html">Camera inspection simulator</a></h2>
+        <div><p>A camera flags a faulty carton. How do I know it actually left the line? I simulated a second sensor to confirm where it went.</p><p class="project-tags">Python · Pygame · Computer vision</p></div>
+        <div class="archive-detail"><p class="project-meta">Industrial automation</p></div>
+      </article>
+      <article class="archive-row">
+        <h2><a href="capri-obs/index.html">Capri OBS voice control</a></h2>
+        <div>
+          <p>I defined how a voice command should handle two similarly named scenes in OBS Studio. I used synthetic speech to check the order of actions in a multi-step request.</p>
+          <p class="project-tags">Windows &middot; Local speech recognition &middot; OBS Studio</p>
+        </div>
+        <div class="archive-detail">
+          <p class="project-meta">AI-assisted development</p>
+        </div>
+      </article>
       <article class="archive-row">
         <h2><a href="timesheet-application/index.html">Employee timesheet reporting</a></h2>
         <div>
@@ -67,16 +87,6 @@
         <div class="archive-detail">
           <p class="project-meta">Desktop application</p>
           <a class="action-link" href="https://github.com/MichaelWalshe34/Work-From-Home">Timesheet code on GitHub</a>
-        </div>
-      </article>
-      <article class="archive-row">
-        <h2><a href="webcam-motion-tracker/index.html">Webcam motion tracker</a></h2>
-        <div>
-          <p>I divided a webcam view into a 6 &times; 8 grid to report where movement occurred. The tracker filters out small changes and reports each active cell once per frame.</p>
-          <p class="project-tags">Python &middot; OpenCV</p>
-        </div>
-        <div class="archive-detail">
-          <p class="project-meta">Computer vision prototype</p>
         </div>
       </article>
       <article class="archive-row">
@@ -90,13 +100,13 @@
         </div>
       </article>
       <article class="archive-row">
-        <h2><a href="capri-obs/index.html">Capri OBS voice control</a></h2>
+        <h2><a href="webcam-motion-tracker/index.html">Webcam motion tracker</a></h2>
         <div>
-          <p>I defined how a voice command should handle two similarly named scenes in OBS Studio. I used synthetic speech to check the order of actions in a multi-step request.</p>
-          <p class="project-tags">Windows &middot; Local speech recognition &middot; OBS Studio</p>
+          <p>I divided a webcam view into a 6 &times; 8 grid to report where movement occurred. The tracker filters out small changes and reports each active cell once per frame.</p>
+          <p class="project-tags">Python &middot; OpenCV</p>
         </div>
         <div class="archive-detail">
-          <p class="project-meta">AI-assisted development</p>
+          <p class="project-meta">Computer vision prototype</p>
         </div>
       </article>
     </div>

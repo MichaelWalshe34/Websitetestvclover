@@ -52,79 +52,48 @@
     </svg>
   </button>
   <main id="main-content" tabindex="-1">
-    <section class="hero wrap" aria-labelledby="owner-name">
-      <p class="eyebrow">North Lakes · Greater Brisbane, QLD</p>
-      <div class="hero-grid">
-        <div>
-          <h1 class="owner-name" id="owner-name">Michael Dock-Walshe</h1>
-          <p class="direction">IT support &amp; Python automation</p>
+    <section class="hero wrap spotlight" aria-labelledby="owner-name">
+      <div>
+        <p class="eyebrow">North Lakes · Greater Brisbane, QLD</p>
+        <h1 class="owner-name" id="owner-name">Michael <br>Dock-Walshe</h1>
+        <p class="direction">IT support &amp; Python automation</p>
+        <p class="hero-copy">I’m a TAFE Queensland robotics graduate looking for my first IT support role. I help people troubleshoot Windows PCs and printers, and I build tools that make those problems easier to diagnose.</p>
+        <div class="actions">
+          <a class="button" href="projects/pc-health-desk/index.html#demo">Try the PC Health Desk demo</a>
+          <a class="action-link" href="#contact">Get in touch</a>
         </div>
-        <p class="hero-copy">I’m a TAFE Queensland robotics graduate looking for my first IT support role. I help classmates and friends troubleshoot Windows PCs and printers, and I write Python tools to simplify everyday tasks.</p>
       </div>
-      <div class="actions">
-        <a class="button" href="#work">Explore my projects</a>
-        <a class="action-link" href="#contact">Get in touch</a>
-      </div>
+      <figure class="showcase">
+        <a href="projects/pc-health-desk/index.html"><img src="assets/images/desktop.png" width="1200" height="850" fetchpriority="high" alt="Explore PC Health Desk, showing a fictional Windows scan with two findings"></a>
+        <figcaption>Featured project <a href="projects/pc-health-desk/index.html">PC Health Desk ↗</a></figcaption>
+      </figure>
     </section>
-
     <section class="section" id="work" aria-labelledby="work-heading">
       <div class="wrap">
         <div class="section-heading">
           <h2 id="work-heading">Selected projects</h2>
-          <a class="action-link" href="projects/index.html">All projects</a>
+          <a class="action-link" href="projects/index.html">All six projects</a>
         </div>
-        <article class="project-row">
-          <div class="project-heading">
-            <p class="project-meta">Desktop application</p>
-            <h3>Employee timesheet reporting</h3>
-          </div>
-          <figure class="project-media">
-            <img src="assets/images/timesheet-flow.svg" width="640" height="360" alt="Five sample entries of 6, 7, 8, 5 and 4 hours pass through a CSV file to give a 30-hour week.">
-            <figcaption>Sample timesheet for one employee</figcaption>
-          </figure>
-          <div class="project-copy">
-            <p>I built a form that checks daily hours before saving them. A separate report adds up each employee’s week and gives the reviewer a team total.</p>
-            <p class="project-tags">Python · Tkinter · CSV</p>
-            <div class="actions">
-              <a class="action-link" href="projects/timesheet-application/index.html">Explore the timesheet application</a>
-              <a class="action-link" href="https://github.com/MichaelWalshe34/Work-From-Home">View source on GitHub</a>
-            </div>
-          </div>
-        </article>
-        <article class="project-row">
-          <div class="project-heading">
-            <p class="project-meta">TAFE Queensland coursework</p>
-            <h3>Packing-line conveyor simulation</h3>
-          </div>
-          <figure class="project-media">
-            <img src="assets/images/conveyor-sequence.svg" width="640" height="360" alt="The parts conveyor fills a box with five items. The box conveyor then advances the box and the counter resets." loading="lazy">
-            <figcaption>One cycle of the simulated packing line</figcaption>
-          </figure>
-          <div class="project-copy">
-            <p>I translated a packing-line brief into six rungs of ladder logic. Two simulated conveyors work in sequence to fill each box with five parts and move it along.</p>
-            <p class="project-tags">PLC ladder logic · Sensors · Counters</p>
-            <div class="actions">
-              <a class="action-link" href="projects/conveyor-simulation/index.html">See the conveyor sequence</a>
-            </div>
-          </div>
-        </article>
-        <article class="project-row">
-          <div class="project-heading">
-            <p class="project-meta">Computer vision prototype</p>
-            <h3>Webcam motion tracker</h3>
-          </div>
-          <figure class="project-media">
-            <img src="assets/images/motion-grid.svg" width="640" height="360" alt="Multiple detections fall in the same grid cell and produce one location report for that frame." loading="lazy">
-            <figcaption>Example of grouping motion detections by cell</figcaption>
-          </figure>
-          <div class="project-copy">
-            <p>I built a webcam tool that reports where movement occurs. It filters out small changes in the image and groups nearby detections so each active cell is reported once per frame.</p>
-            <p class="project-tags">Python · OpenCV</p>
-            <div class="actions">
-              <a class="action-link" href="projects/webcam-motion-tracker/index.html">Explore the motion tracker</a>
-            </div>
-          </div>
-        </article>
+        <div class="tiles">
+          <a class="tile" href="projects/pc-health-desk/index.html">
+            <span class="project-meta">01 / Windows diagnostics</span>
+            <h3>PC Health Desk</h3>
+            <p>I built a Windows app that runs 16 read-only checks. Compare two visits to see which issue cleared and which still needs investigation.</p>
+            <span class="more">Read case study →</span>
+          </a>
+          <a class="tile" href="projects/camera-inspection/index.html">
+            <span class="project-meta">02 / Industrial automation</span>
+            <h3>Camera inspection simulator</h3>
+            <p>A camera flags a faulty carton. How do I know it actually left the line? I simulated a second sensor to confirm where it went.</p>
+            <span class="more">Read case study →</span>
+          </a>
+          <a class="tile" href="projects/capri-obs/index.html">
+            <span class="project-meta">03 / Voice interfaces</span>
+            <h3>Capri OBS voice control</h3>
+            <p>When two OBS scene names are similar, Capri asks which one you mean. I tested how it handles requests with more than one action.</p>
+            <span class="more">Read case study →</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -186,12 +155,43 @@
       <div class="wrap">
         <div class="prose">
           <h2 id="about-heading">How I troubleshoot</h2>
-          <p>When a Python package failed to build on Python 3.13, I set up a separate 3.11 environment to investigate. The application still reported missing face-recognition models. I checked the installed packages and found the models were present. That narrowed the next question to why the application couldn’t find them.</p>
+          <a class="action-link" href="#notes">Browse five troubleshooting notes</a>
+          <p>I start by asking what changed, then look for a way to check whether the fix worked. In the <a href="projects/pc-health-desk/index.html#demo">PC Health Desk example</a>, a second scan shows that the drive has space again. A new crash still needs a separate investigation.</p>
           <p>I take the same approach when I use AI to help write code. On my <a href="projects/capri-obs/index.html">Capri OBS voice-control project</a>, I specified when the tool should ask for clarification and used a synthetic speech test to check the order of two requested actions.</p>
         </div>
       </div>
     </section>
 
+    <section class="section" id="notes">
+      <div class="wrap">
+        <div class="section-heading"><h2>Troubleshooting notes</h2></div>
+        <details>
+          <summary>Why does the same Python app work on only one PC?</summary>
+          <p>Compare the interpreter paths and versions on both machines. Run <code>python -m pip show PACKAGE</code> with the interpreter that launches the app. Replace PACKAGE with the distribution name. If the package is installed elsewhere, check the interpreter selected in the editor before changing dependencies.</p>
+          <p><strong>Follow-up check</strong> · Start the app from the intended environment and repeat the action that originally failed.</p>
+        </details>
+        <details>
+          <summary>What caused an unexpected restart?</summary>
+          <p>Write down the time, what was running and whether a stop code appeared. Open Reliability Monitor and compare that time with the Windows failures it lists. A record of an unexpected shutdown alone cannot tell you whether power, software or hardware caused it.</p>
+          <p><strong>Follow-up check</strong> · Compare the next incident with the first. If the same stop code recurs, include both timestamps and the code in the support request.</p>
+        </details>
+        <details>
+          <summary>Is low disk space slowing down Windows?</summary>
+          <p>Check free space under Settings → System → Storage. Then watch disk activity in Task Manager while reproducing the delay. A nearly full drive and a busy drive are different observations.</p>
+          <p><strong>Follow-up check</strong> · After freeing space with the owner’s agreement, repeat the same task and record both the free space and the time it takes.</p>
+        </details>
+        <details>
+          <summary>Why does a printer appear online but print nothing?</summary>
+          <p>Check the selected printer and its queue for a paused job. Try a Windows test page. If that prints, compare the printer and paper settings inside the original application. If it fails, check the printer display and connection.</p>
+          <p><strong>Follow-up check</strong> · Print one page from the original document and confirm that it reaches the right printer.</p>
+        </details>
+        <details>
+          <summary>Which Event Viewer entries matter?</summary>
+          <p>Open Windows Logs → System in Event Viewer. Filter to a few minutes around the problem. Record the source, event ID and message for relevant entries, including any warnings before the failure.</p>
+          <p><strong>Follow-up check</strong> · Look at a normal session too. A warning that appears on every healthy startup is weaker evidence than one that only appears during the fault.</p>
+        </details>
+      </div>
+    </section>
     <section class="section contact" id="contact" aria-labelledby="contact-heading">
       <div class="wrap">
         <div class="prose">
