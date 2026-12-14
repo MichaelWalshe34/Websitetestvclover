@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://michaelwalshe34.com/</loc></url>
-  <url><loc>https://michaelwalshe34.com/projects/</loc></url>
+  <url><loc>https://michaelwalshe34.com/projects.html</loc></url>
+  <url><loc>https://michaelwalshe34.com/contact.html</loc></url>
   <url><loc>https://michaelwalshe34.com/projects/conveyor-simulation/</loc></url>
   <url><loc>https://michaelwalshe34.com/projects/webcam-motion-tracker/</loc></url>
   <url><loc>https://michaelwalshe34.com/projects/timesheet-application/</loc></url>

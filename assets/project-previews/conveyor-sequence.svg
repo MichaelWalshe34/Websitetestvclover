@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-labelledby="title description">
+  <title id="title">Five-part packing cycle</title>
+  <desc id="description">A box holds five parts. An arrow shows the box advancing along the conveyor before the controller resets its counter.</desc>
+  <rect width="640" height="360" fill="#edf2f7"/>
+  <g fill="#4b5b6b" font-family="monospace" font-size="18" letter-spacing="1.4">
+    <text x="36" y="47">FIVE-PART PACKING CYCLE</text>
+  </g>
+  <path d="M36 65H604M36 264H604" fill="none" stroke="#acbbca"/>
+
+  <!-- The filled box and the next position share a single conveyor. -->
+  <path d="M193 117H319V207H193Z" fill="#fff" stroke="#17212d" stroke-width="2.5"/>
+  <path d="M193 117L206 135H306L319 117M206 135V207M306 135V207" fill="none" stroke="#acbbca" stroke-width="1.5"/>
+  <g fill="#174f96">
+    <path d="M221 151h18v18h-18zM247 151h18v18h-18zM273 151h18v18h-18zM234 178h18v18h-18zM260 178h18v18h-18z"/>
+  </g>
+  <path d="M348 163H425M414 152L425 163L414 174" fill="none" stroke="#174f96" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M453 117H579V207H453Z" fill="#e1eaf3" stroke="#174f96" stroke-width="2" stroke-dasharray="7 6"/>
+
+  <path d="M50 207H590A14 14 0 0 1 590 235H50A14 14 0 0 1 50 207Z" fill="#dae4ee" stroke="#17212d" stroke-width="2.5"/>
+  <path d="M66 235V246M574 235V246" fill="none" stroke="#17212d" stroke-width="2.5"/>
+  <g fill="#fff" stroke="#4b5b6b" stroke-width="1.5">
+    <circle cx="56" cy="221" r="6"/><circle cx="104" cy="221" r="6"/><circle cx="152" cy="221" r="6"/>
+    <circle cx="200" cy="221" r="6"/><circle cx="248" cy="221" r="6"/><circle cx="296" cy="221" r="6"/>
+    <circle cx="344" cy="221" r="6"/><circle cx="392" cy="221" r="6"/><circle cx="440" cy="221" r="6"/>
+    <circle cx="488" cy="221" r="6"/><circle cx="536" cy="221" r="6"/><circle cx="584" cy="221" r="6"/>
+  </g>
+
+  <g fill="#17212d" font-family="Arial, sans-serif" font-size="24" font-weight="600">
+    <text x="36" y="311">Fill to five</text>
+    <text x="242" y="311">Advance box</text>
+    <text x="448" y="311">Reset to zero</text>
+  </g>
+  <path d="M198 303H220M214 297L220 303L214 309M397 303H419M413 297L419 303L413 309" fill="none" stroke="#174f96" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
