@@ -240,3 +240,11 @@ nav{gap:24px}
   header img{width:54px;height:40px}
   nav a[href="contact.html"] svg{display:none}
 }
+
+.awards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.awards article{position:relative;padding-right:74px}
+.awards article:first-child{grid-column:1 / -1}
+.awards small svg{position:absolute;top:22px;right:24px}
+@media(max-width:600px){.awards{grid-template-columns:1fr}.awards article:first-child{grid-column:auto}.awards article{padding-right:65px}.awards small svg{top:18px;right:18px}}
+
+.awards article:first-child small{margin-bottom:10px}
