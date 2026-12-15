@@ -1,5 +1,5 @@
 (() => {
-  const key = "mdw-portfolio-theme";
+  const key = "mdw-theme";
   const root = document.documentElement;
   let choice;
   let control;
@@ -13,7 +13,7 @@
   }
 
   function applyTheme() {
-    const dark = choice === "dark";
+    const dark = choice ? choice === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
     root.dataset.theme = dark ? "dark" : "light";
     document.querySelector('meta[name="theme-color"]').content = dark ? "#16345a" : "#1d5fd1";
     if (control) {
